@@ -1,0 +1,13 @@
+echo "# registro-aula-24" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/nicole1921269/registro-aula-24.git
+ git push -u origin main
+
+Segunda=2
+sabado=segunda*2
+domingo=sabado/2
+
+print(domingo)
